@@ -1,0 +1,5 @@
+Git Experiment 1
+This repository demonstrates Git operations.
+GitHub is used to store the remote repository.
+
+
