@@ -3,3 +3,5 @@ This repository demonstrates Git operations.
 GitHub is used to store the remote repository.
 
 Changes are tracked using Git commands.
+
+This change was made directly on GitHub.
