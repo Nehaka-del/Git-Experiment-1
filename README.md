@@ -1,21 +1,30 @@
 
-# Experiment 1 — Git Operations Using GitHub and VS Code
+# Git and DevOps — Version Control Fundamentals
 
-An introductory laboratory experiment demonstrating fundamental Git operations using GitHub and Visual Studio Code.
+A foundational academic experiment demonstrating Git operations using GitHub and Visual Studio Code.
 
 ## Aim
 
-To understand and perform basic distributed version control operations using Git.
+To understand distributed version control and manage files between local and remote repositories.
 
 ## Concepts Covered
 
-- Repository creation
-- Local and remote repositories
-- File tracking
-- Staging changes
-- Creating commits
-- Pushing and pulling changes
-- Viewing commit history
+- Repository initialization
+- File creation and modification
+- Staging and committing changes
+- Remote repository synchronization
+- Branch creation
+- Branch merging
+- Pull requests
+
+## Repository Structure
+
+```text
+CICD/
+├── FILE1
+├── FILE2
+└── README.md
+```
 
 ## Tools Used
 
@@ -24,30 +33,29 @@ To understand and perform basic distributed version control operations using Git
 - Visual Studio Code
 - Windows PowerShell
 
-## Essential Git Commands
+## Development Workflow
 
-| Command | Purpose |
-|---|---|
-| git init | Initialize a repository |
-| git clone | Clone a remote repository |
-| git status | Check repository status |
-| git add | Stage changes |
-| git commit | Record changes |
-| git push | Upload commits |
-| git pull | Retrieve and integrate changes |
-| git log | View commit history |
+```mermaid
+flowchart LR
+    A[Modify Files] --> B[Stage Changes]
+    B --> C[Commit Changes]
+    C --> D[Push to GitHub]
+    D --> E[Review and Merge]
+```
 
 ## Learning Outcomes
 
-- Understanding Git fundamentals
-- Managing tracked files
-- Understanding the Git staging area
-- Maintaining meaningful commit history
-- Synchronizing local and remote repositories
+- Understanding source code management
+- Tracking file changes
+- Managing Git branches
+- Collaborating through GitHub
+- Building foundational DevOps knowledge
 
-## Project Type
+## Related Experiments
 
-Academic Git and DevOps laboratory experiment.
+- [Git Experiment 1](https://github.com/Nehaka-del/Git-Experiment-1)
+- [Local Git Project](https://github.com/Nehaka-del/Local-Git-Project)
+- [GitHub Actions CI](https://github.com/Nehaka-del/GitHub-Actions-CI)
 
 ## Author
 
